@@ -1,0 +1,20 @@
+# .streamlit/config.toml
+
+[theme]
+# The base theme to inherit from ("light" or "dark").
+base = "dark" 
+
+# Primary accent color for interactive elements (buttons, sliders, etc.)
+primaryColor = "#3498DB" # A vibrant blue
+
+# Background color for the main content area
+backgroundColor = "#f8fafc" # Very dark blue/grey
+
+# Background color for sidebar and most interactive widgets
+secondaryBackgroundColor = "#ffffff" # Slightly lighter dark blue/grey
+
+# Color for text
+textColor = "#111827" # Off-white for contrast
+
+# Font family
+font = "sans serif"
